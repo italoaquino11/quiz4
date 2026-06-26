@@ -1,0 +1,8 @@
+{
+  "name": "3 Remix: z-+M - quiz: Korah - Assessoria de Corrida (VF)",
+  "description": "Landing page interativa e quiz de diagnóstico de perfil para atletas e corredores da assessoria Korah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
